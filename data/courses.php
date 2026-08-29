@@ -1,0 +1,12 @@
+<?php
+$courses = [
+    ['category' => 'Security', 
+    'title' => 'The Cybersecurity Masterclass', 'description' => 'An immersive programme for professionals seeking to excel in cybersecurity, navigating and countering evolving cyber threats.', 'duration' => '6 weeks', 'level' => 'Intermediate', 'image' => '/assets/images/cybersecurity.jpg'],
+    ['category' => 'Project Management', 'title' => 'Project Management Professional (PMP)', 'description' => 'Core project management concepts, methodologies and best practices aligned with PMI standards. A solid foundation for the PMP certification exam.', 'duration' => '6 weeks', 'level' => 'All levels', 'image' => '/assets/images/project management.jpg'],
+    ['category' => 'Analysis', 'title' => 'Certified Business Analyst', 'description' => 'A transformative programme equipping participants with the skills, methodologies and tools essential for effective business analysis and certification.', 'duration' => '6 weeks', 'level' => 'Intermediate', 'image' => '/assets/images/business analyst.jpg'],
+    ['category' => 'Sales & BD', 'title' => 'Business Development Executives', 'description' => 'Elevate the effectiveness of business development professionals with the core competencies for success in a fast-evolving growth landscape.', 'duration' => '9 weeks', 'level' => 'All levels', 'image' => '/assets/images/competency.jpg'],
+    ['category' => 'Communication', 'title' => 'Business Report Writing & Communication', 'description' => 'Craft effective business reports and sharpen communication clarity, concision and impact in business documentation.', 'duration' => '6 weeks', 'level' => 'Intermediate', 'image' => '/assets/images/effective.jpg'],
+    ['category' => 'Data', 'title' => 'Data Analytics Essentials', 'description' => 'Practical applications and real-world examples that equip participants with the skills to leverage data effectively in their profession.', 'duration' => '9 weeks', 'level' => 'All levels', 'image' => '/assets/images/data analytics.jpg'],
+    ['category' => 'Sales', 'title' => 'Mastering the Sales Cycle', 'description' => 'Optimize sales processes, enhance customer engagement and achieve targets through stages, tools and lead identification.', 'duration' => '6 weeks', 'level' => 'Intermediate', 'image' => '/assets/images/mastering.jpg'],
+];
+?>

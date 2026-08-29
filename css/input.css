@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "General Sans";
+  src: url("../assets/fonts/general-sans/GeneralSans-Regular.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("../assets/fonts/general-sans/GeneralSans-Medium.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("../assets/fonts/general-sans/GeneralSans-Semibold.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nib Pro";
+  src: url("../assets/fonts/nib-pro/NibPro-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nib Pro";
+  src: url("../assets/fonts/nib-pro/NibPro-SemiBold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@theme {
+  --animate-marquee: marquee 20s linear infinite;
+  --font-general: "General Sans", sans-serif;
+  --font-nib: "Nib Pro", serif;
+}
+
+@keyframes marquee {
+  from {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translate(-50%);
+  }
+}
+
+@keyframes page-enter {
+  from {
+    transform: translateY(8px);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-leave {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0.98;
+    transform: translateY(-4px);
+  }
+}
+
+body {
+  animation: page-enter 420ms ease-out both;
+}
+
+body.page-leaving {
+  animation: page-leave 180ms ease-in both;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a,
+button {
+  transition:
+    color 220ms ease,
+    background-color 220ms ease,
+    border-color 220ms ease,
+    opacity 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+img {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.motion-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 600ms ease,
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.motion-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transition:
+    max-height 350ms ease,
+    opacity 250ms ease;
+}
+
+.mobile-menu.is-open {
+  max-height: 600px;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body,
+  body.page-leaving,
+  .scroll-reveal,
+  .motion-item,
+  .mobile-menu {
+    animation: none;
+    transition: none;
+  }
+
+  .scroll-reveal,
+  .motion-item {
+    opacity: 1;
+    transform: none;
+  }
+}
